@@ -1,0 +1,28 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.apk
+*.aab
+*.log
+.vs/
+.vscode/
+.idea/
+crashlytics-build.properties
+
+# Secrets: signing key and the Google Cloud API key
+*.keystore
+*.jks
+GeospatialApiKey.txt
+ProjectSettings/ARCoreExtensionsProjectSettings.json
